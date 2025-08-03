@@ -13,7 +13,7 @@ public class Sistema {
 
     Estacionamento estacionamento = new Estacionamento();
 
-    List<Veiculo> veiculosList = new ArrayList<Veiculo>();
+    List<Veiculo> veiculosList = new ArrayList<>();
 
     public void cadastrarVeiculos(){;
         System.out.print("Placa: ");
