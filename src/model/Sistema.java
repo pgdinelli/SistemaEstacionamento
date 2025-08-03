@@ -11,8 +11,6 @@ import java.util.Scanner;
 public class Sistema {
     Scanner sc = new Scanner(System.in);
 
-    Estacionamento estacionamento = new Estacionamento();
-
     List<Veiculo> veiculosList = new ArrayList<>();
 
     public void cadastrarVeiculos(){;
@@ -38,6 +36,7 @@ public class Sistema {
             System.out.println("Veículo não encontrado ou já foi removido.");
         } else {
             veiculosList.remove(v);
+            calcularPreco();
             System.out.println("Veículo removido com sucesso.");
         }
 
@@ -50,6 +49,16 @@ public class Sistema {
     }
 
     public void calcularPreco(){
+        System.out.print("Informe o preço fixo: ");
+        double precoInicial = sc.nextDouble();
+        System.out.print("Informe o valor cobrado por hora: ");
+        double precoPorHora = sc.nextDouble();
+        System.out.print("Informe quantas horas o veículo ficou estacionado: ");
+        int horas = sc.nextInt();
 
+        Estacionamento estacionamento = new Estacionamento(precoInicial, precoPorHora, horas);
+
+        double total = estacionamento.getprecoPorHora() * estacionamento.getHoras() + estacionamento.getPrecoInicial();
+        System.out.printf("Total: %.2f\n", total);
     }
 }

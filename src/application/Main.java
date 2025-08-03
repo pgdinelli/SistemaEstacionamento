@@ -2,12 +2,15 @@ package application;
 
 import model.Sistema;
 
+import java.util.Locale;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
         Sistema sistema = new Sistema();
+
         System.out.println("Olá, seja bem vindo ao sistema de gerenciamento do estacionamento!");
         System.out.println("Escolha uma das opções abaixo para continuar:");
 
@@ -24,9 +27,6 @@ public class Main {
                     break;
                 case 3:
                     sistema.listarVeiculos();
-                    break;
-                case 4:
-                    sistema.calcularPreco();
                     break;
                 default:
                     System.out.println("Programa encerrado.");

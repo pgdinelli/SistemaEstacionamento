@@ -1,29 +1,28 @@
 package entities;
 
 public class Estacionamento {
-    private String vagas;
     private double precoInicial;
-    private double precoFinal;
+    private double precoPorHora;
     private int horas;
 
     public Estacionamento() {
     }
 
-    public Estacionamento(String vagas, double precoInicial, double precoFinal, int horas) {
-        this.vagas = vagas;
+    public Estacionamento(double precoInicial, double precoPorHora, int horas) {
         this.precoInicial = precoInicial;
-        this.precoFinal = precoFinal;
+        this.precoPorHora = precoPorHora;
         this.horas = horas;
     }
 
-    public String getVagas() {
+
+    /*public String getVagas() {
         return vagas;
     }
 
     public void setVagas(String vagas) {
         this.vagas = vagas;
     }
-
+*/
     public double getPrecoInicial() {
         return precoInicial;
     }
@@ -32,12 +31,12 @@ public class Estacionamento {
         this.precoInicial = precoInicial;
     }
 
-    public double getPrecoFinal() {
-        return precoFinal;
+    public double getprecoPorHora() {
+        return precoPorHora;
     }
 
-    public void setPrecoFinal(double precoFinal) {
-        this.precoFinal = precoFinal;
+    public void setprecoPorHora(double precoPorHora) {
+        this.precoPorHora = precoPorHora;
     }
 
     public int getHoras() {
